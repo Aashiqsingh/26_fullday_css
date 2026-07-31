@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        height: 300px;
+        width: 300px;
+        background-image: url('https://m.media-amazon.com/images/I/61DjLU0LGXL._AC_UF894,1000_QL80_.jpg');
+        background-size: cover;
+    }
+    .box::before{
+        content: '';
+        position: absolute;
+        height: 300px;
+        width: 300px;
+
+        /* right: 968px; */
+        bottom: 250px;
+        /* background-color: rgba(0, 0, 255, 0.662); */
+        background-image: url('https://media.licdn.com/dms/image/v2/D4D03AQHkULwzSw4h5w/profile-displayphoto-scale_200_200/B4DZvqsbyVHgAY-/0/1769169076250?e=2147483647&v=beta&t=8_0txsZKVVElqwFFKr50xZmsvl865-BVx0IXAuEP88M');
+        background-size: cover;
+        opacity: 0.6;
+
+        transition: 1s;
+    }
+    .box:hover::before{
+        width: 0px;
+        height: 0;
+
+        transition: 1s;
+    }
+</style>
+<body>
+    
+
+    <div class="box">
+        
+    </div>
+
+
+
+</body>
+</html>
