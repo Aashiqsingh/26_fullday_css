@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    a{
+        color: orangered;
+    }
+    a[target="_self"]{
+        color: green;
+    }
+    a[target]{
+        color: blue;
+    }
+
+
+    p{
+        color: red;
+    }
+    p[height="20"]{
+        color: green;
+    }
+    p[abc]{
+        color: blue;
+    }
+
+
+    input{
+        background-color: red;
+    }
+
+    input[readonly]{
+        background-color: green;
+        color: white;
+    }
+    input[placeholder="abc"]{
+        background-color: blue;
+        color: green;
+        border: none;
+        outline: none;
+    }
+</style>
+<body>
+
+
+    <!-- <div class="box">
+        <a href="">Home</a>
+        <a href="" target="_self">About</a>
+        <a href="" target="_top">Services</a>
+        <a href="" target="">Contact</a>
+        <a href="" target>Blog</a>
+    </div> -->
+
+
+    <!-- <div class="box">
+        <p align="center">Lorem ipsum dolor sit amet.</p>
+        <p align="right">Lorem ipsum dolor sit amet.</p>
+        <p height="20">Lorem ipsum dolor sit amet.</p>
+        <p width="200">Lorem ipsum dolor sit amet.</p>
+         <p abc>Lorem ipsum dolor sit amet. </p>
+    </div> -->
+
+
+    <input type="text">
+    <input type="text" placeholder="abc">
+    <input type="text" placeholder="Enter your name" disabled>
+    <input type="text" placeholder="Enter your name" readonly>
+    <input type="text" placeholder="Enter your name" required>
+
+
+    
+</body>
+</html>
