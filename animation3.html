@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: black;
+    }
+    .box{
+        height: 500px;
+        width: 500px;
+        background: repeating-radial-gradient(black 20% , black 20%, white 30%);
+
+            border-radius: 40%;
+        margin: auto;
+        animation-name: round;
+        animation-duration: 2s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+    }
+    @keyframes round{
+        from{
+            transform: rotate(0);
+        }
+        to{
+            transform: rotate(360deg) scale(1.4);
+            background: repeating-radial-gradient(white 20% , black 30%);
+        }
+    }
+</style>
+<body>
+    
+    <div class="box">
+
+    </div>
+
+
+</body>
+</html>

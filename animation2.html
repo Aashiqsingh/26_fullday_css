@@ -9,38 +9,51 @@
     .box{
         height: 200px;
         width: 200px;
-        background-color: black;
+        background-color: red;
 
         animation-name: ani1;
         animation-duration: 4s;
         animation-iteration-count: infinite;
-        animation-timing-function: linear;
-/* 
 
-        animation-direction: reverse;
-        animation-direction: alternate;
-        animation-direction: alternate-reverse; */
-        /* animation-play-state: running; */
-
-        /* animation-fill-mode: backwards; */
-
+        position: absolute;
     }
     @keyframes ani1{
-        0%{
-            transform: translate(0px,0px);
+        /* from{
+            height: 0;
+            width: 0;
         }
-        25%{
-            transform: translate(400px,0px);
-        }
-        50%{
-            transform: translate(400px,400px);
-        }
-        75%{
-            transform: translate(0px,400px);
-        }
-        100%{
-            transform: translate(0px,0px);
-        }
+        to{
+            height: 400px;
+            width: 400px;
+            background-color: blue;
+            border-radius: 50%;
+            border: 10px dotted yellow;
+
+            
+        } */
+
+         0%{
+            top: 0;
+            left: 0;
+         }
+         25%{
+            left: 400px;
+            top: 0;
+         }
+         50%{
+            left: 400px;
+            top: 400px;
+            background-color: blue;
+         }
+         75%{
+            left: 0;
+            top: 400px;
+         }
+         100%{
+             top: 0;
+             left: 0;
+         }
+         
     }
 </style>
 <body>
