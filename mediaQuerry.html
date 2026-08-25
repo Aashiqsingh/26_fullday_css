@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        /* height: 400px; */
+        height: 400px;
+        width: 100%;
+        /* width: auto; */
+        background-color: teal;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .para{
+        width: 65%;
+        font-size: 20px;
+        color: white;
+    }
+    .poster{
+        width: 30%;
+    }
+    .poster img{
+        width: 100%;
+        border-radius: 40px;
+    }
+
+
+    @media(max-width: 500px){
+        .main{
+            background-color: red;
+            display: flex;
+            height: auto;
+            padding: 10px;
+            flex-direction: column-reverse;
+        }
+        .poster{
+            width: 100%;
+            text-align: center;
+        }
+        .poster img{
+            width: 70%;
+            height: 300px;
+        }
+        .para{
+            width: 100%;
+            font-size: 17px;
+            text-align: justify;
+        }
+    }
+
+    @media(min-width: 500px) and (max-width:1000px){
+        .main{
+            background-color: blue;
+            flex-direction: column;
+            height: auto;
+            padding: 10px;
+        }
+        .poster{
+            width: 100%;
+            text-align: center;
+        }
+        .poster img{
+            width: 70%;
+        }
+        .para{
+            width: 100%;
+            font-size: 18px;
+            text-align: justify;
+            color: yellow;
+        }
+    }
+
+
+    @media(min-width: 1000px){
+        .main{
+            background-color: green;
+            border-radius: 40px;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+        }
+        .poster img{
+            border: 5px solid red;
+        }
+        .para{
+            text-align: justify;
+        }
+    }
+
+</style>
+<body>
+
+    <!-- mdeia queerry : for resoponsive website  -->
+
+
+    <div class="main">
+        
+        <div class="para"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, perferendis voluptas quae vero deserunt totam excepturi cum dolor ex praesentium, magni molestiae nesciunt dolores, non commodi animi. Beatae, architecto! Sunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae impedit tempora nulla reprehenderit dicta itaque earum quo ut ratione sed. Iste voluptatibus dolorum quisquam deleniti. Quis assumenda quas laudantium placeat dolorum labore praesentium, vitae sed laborum quaerat quos nam adipisci, beatae itaque. Quasi debitis deleniti excepturi architecto eum esse. Recusandae deserunt veniam harum consequatur eum doloremque ratione accusamus dolorem iste at sit sapiente, facilis minima asperiores fugiat, aliquid dolores quibusdam itaque similique, nesciunt molestiae! Necessitatibus dicta, molestiae perferendis est harum esse aliquam fugiat! Sint obcaecati quas nobis laboriosam quam fuga tempora voluptate iste cumque labore, voluptatibus in asperiores eum autem.</p>
+</div>
+<div class="poster">
+        <img src="https://pbs.twimg.com/profile_images/968380843906527233/26WKEI9O_400x400.jpg" alt="">
+        </div>
+    </div>
+
+
+
+    
+</body>
+</html>
